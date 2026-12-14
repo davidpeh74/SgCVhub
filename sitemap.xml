@@ -20,4 +20,6 @@
   <url><loc>https://sgcvhub.com/blog/coe-guide</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://sgcvhub.com/privacy</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://sgcvhub.com/terms</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://sgcvhub.com/blog/erp2-obu-fleet</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sgcvhub.com/blog/2027-changes</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
